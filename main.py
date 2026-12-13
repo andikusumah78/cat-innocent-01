@@ -168,8 +168,8 @@ ellipse(828, 462, 40, 24, (250, 178, 160))
 for dy in (-26, 0, 26):                                                # whiskers
     line(586, 466 + dy, 448, 446 + dy * 2, 5, INK)
     line(790, 466 + dy, 928, 446 + dy * 2, 5, INK)
-ring(688, 168, 128, 34, 13, GOLD)                                      # the halo
-ring(688, 168, 128, 34, 4, (255, 226, 130))
+ring(688, 168, 128, 34, 9, GOLD)                                       # the halo
+ring(688, 168, 128, 34, 3, (255, 226, 130))
 for x, y in ((452, 210), (924, 250), (884, 120), (500, 96)):           # sparkles of innocence
     line(x - 22, y, x + 22, y, 7, GOLD)
     line(x, y - 22, x, y + 22, 7, GOLD)
